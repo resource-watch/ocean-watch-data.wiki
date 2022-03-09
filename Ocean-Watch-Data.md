@@ -1,4 +1,15 @@
-Welcome to the ocean-watch-data wiki!
-[Ocean Watch](https://oceanwatchdata.org) is a custom static [dashboard](https://resource-watch.github.io/doc-api/reference.html#dashboard) on Resource Watch featuring ocean-data resources. 
+[Ocean Watch](https://oceanwatchdata.org) is curated set of data "resources", stitched together using a custom [dashboard](https://resource-watch.github.io/doc-api/reference.html#dashboard) on [Resource Watch](https://resourcewatch.org). 
 
-This repository contains code related documentation for dataset processing, analysis, and visualization of resources managed by the Ocean Watch data team. This repository focuses on the resources that require data-processing: [`datasets`](../blob/master/datasets/), [`widgets`](../blob/master/widgets/), and [`indicators`](../blob/master/indicators/). 
+__Resources__ refer to all the elements hosted on Ocean Watch. These include __indicators__, chart and map __widgets__, __mini-explores__, and __text__ as well as the __datasets__ and __layers__ that underlie these elements. There are two broad categories of resources on Ocean Watch (1) standard Resource Watch resources (2) custom Ocean Watch resources
+
+# The repository
+The [`ocean-watch-data` repository](../blob/master) contains code related documentation for dataset processing, analysis, and visualization of only those resources which _require data processing__ by the Ocean Watch Data Team: [`datasets`](../blob/master/datasets/), [`widgets`](../blob/master/widgets/), and [`indicators`](../blob/master/indicators/). 
+
+# The wiki
+The wiki covers _all_ resources on Ocean Watch and can be used to answer the following questions
+1. What are the different types of resources on Ocean Watch?
+2. Where are the resources on Ocean Watch stored?
+3. How are resources on Ocean Watch created?
+4. How are resources on Ocean Watch maintained?
+
+_Note: Because Ocean Watch is a custom page on Resource Watch, it also utilizes some existing resources (mostly datasets) managed by the Resource Watch Data Team. Information about these resources can be found in the [Resource Watch repository](https://github.com/resource-watch)._
