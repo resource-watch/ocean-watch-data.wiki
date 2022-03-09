@@ -1,4 +1,4 @@
-[Ocean Watch](https://oceanwatchdata.org) is curated set of data "resources", stitched together using a custom [dashboard](https://resource-watch.github.io/doc-api/reference.html#dashboard) on [Resource Watch](https://resourcewatch.org). 
+[Ocean Watch](https://oceanwatchdata.org) is a set of ocean data resources, curated using a custom [dashboard](https://resource-watch.github.io/doc-api/reference.html#dashboard) on [Resource Watch](https://resourcewatch.org). 
 
 __Resources__ refer to all the elements hosted on Ocean Watch. These include __indicators__, chart and map __widgets__, __mini-explores__, and __text__ as well as the __datasets__ and __layers__ that underlie these elements. There are two broad categories of resources on Ocean Watch (1) standard Resource Watch resources (2) custom Ocean Watch resources
 
