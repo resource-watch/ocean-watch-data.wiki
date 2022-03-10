@@ -1,5 +1,5 @@
 # What is a chart widget?
-Think pie, bar, scatter or line charts. Like all widgets, chart widgets are specified with the `widgetConfig` property.
+Think pie, bar, scatter or line charts. Like all widgets, the display of chart widgets is rendered with the `widgetConfig` property.
 
 # Vega
 The standard approach for building widget configuration objects uses Vega grammar. The RW API does not apply any restriction to the data saved in the widget configuration field (widgetConfig). This allows for a very high level of flexibility but has the downside of making it harder to document how to use widgets. It is recommended that you take a look at the API documentation section about [Widget configuration using vega grammar](https://resource-watch.github.io/doc-api/concepts.html#widget-configuration-using-vega-grammar) as well as the [Vega documention](https://vega.github.io/vega/docs/).  
