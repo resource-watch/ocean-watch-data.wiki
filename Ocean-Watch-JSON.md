@@ -77,7 +77,7 @@ Custom Ocean Watch resources, such as `indicators`, `text`, and `mini-explore` m
 
 ### Updating the Ocean Watch JSON 
 The JSON file is managed by the Vizzuality development team via Github. The Ocean Watch data team can edit the JSON by creating a fork.
-![image](https://user-images.githubusercontent.com/48990320/157570263-8958b17c-1808-4abe-a0ef-1a9b26238f38.png)
+<br>![image](https://user-images.githubusercontent.com/48990320/157570263-8958b17c-1808-4abe-a0ef-1a9b26238f38.png)
 
 It can be easier to copy the file and edit in a text editor, instead of directly in the Github browser. After making the necessary edits to the file, you can propose your changes and submit a pull request. It is recommended to make any initial updates in the `staging` property first. Then review these changes in the [`staging` site](https://staging.resourcewatch.org/dashboards/ocean-watch). If the updates pass in `staging`, make the corresponding changes in the `production` property and submit a second pull request.
 
