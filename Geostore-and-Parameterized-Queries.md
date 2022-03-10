@@ -21,7 +21,7 @@ SELECT * FROM "wri-rw".gadm36_0 WHERE name_0 ILIKE 'Global'
 ```
 There is no geometry, but its geostore id is used to parameterize charts on the `intro` page.
 
-## Parametrization 1. 
+## Parametrization 
 Many resources on Ocean Watch use a SQL `query` to load data. When this query is parameterized, the resource on Ocean Watch loads data for the specific country or territory. To create a parameterized query, follow the guidance below.
 
 ### Creating Parameterized Queries
