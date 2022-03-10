@@ -128,7 +128,7 @@ The Vega Editor allows you to share a rendering of your configuration. This can 
 ## Refine in the Widget Editor:
 Once you have your widgetConfiguration, you are ready to test and refine in the [Widget Editor](https://vizzuality.github.io/widget-editor/). Switch to "Advanced" mode, and copy and paste your specification. This will render the `widgetConfig` as it will appear on Resource Watch (if you encounter any differences, it may be becuase the version of `vega` used on Resource Watch is slightly behind the Widget Editor). It is recomended to change the tooltip to the Widget Editor custom tooltip and remove the Vega tooltip parameter (see above note). At this point, you can also remove the `width` and `height` properties, as those will get overwritten. If you are creating a parameterized widget, the final step will be to swap in the `{{geostore_env}}` and `{{geostore_id}}` placeholders in  `url` in the `data` property. Once you add the placeholders, the data cannot load and the specification will no longer render.
 
-## Creating an advanced widget on Resource Watch
+# Creating an advanced widget on Resource Watch
 Once you have tested your `widgetConfig` in the Widget Editor (and paramterized the `data` url query if necessary), you are ready to ingest it into Resource Watch.
 
 Although it is possible to create advanced widgets in the Resource Watch backoffice, it is more reliable and effcient to use the API. In this section you'll find information on the process of creating a widget in the RW API. Creating a widget is done using a POST request and passing the relevant data as body files. The Ocean/Resource Watch data team use the [`advanced-widget-writer`](../../data-team-tools/advanced_widget_writer/) to create and edit widgets and their metadata. Refer to the [creating a widget](https://resource-watch.github.io/doc-api/reference.html#creating-a-widget) section of the RW API documentation for information on the `POST` request. [Reference information](https://resource-watch.github.io/doc-api/reference.html#widget-reference) about each of the supported body fields is also available in the API documentation. To create a new widget, use the [`advanced_chart_widget_create` script](../../data-team-tools/advanced_widget_writer/advanced_chart_widget_create.py) Fill in the fields, including the `widgetConfig`, the `title`, and the `description`. 
@@ -139,7 +139,7 @@ name = 'Contribution of blue food to protein supply in {{geostore_country_name}}
 ``` 
 After you run the script, it will return the id of the newly created widget.
 
-## Creating widget metadata on Resource Watch
+# Creating widget metadata on Resource Watch
 After you have created the widget, you can use the [`advanced_chart_widget_metadata_create` script](../../data-team-tools/advanced_widget_writer/advanced_chart_widget_metadata_create.py) to create metadata for the widget. Metadata fields inlcude `links` and a `caption`. 
 
 The content of the `links` property depends on the type of underlying datasets. Always include a link to the source(s) website(s). Include a link to the Resource Watch explore page for any published datasets. Include a link to the dataset folder in Github is the dataset is unpublished. If the widget is a chart widget, include a link to the widget folder in Github. Use the below as an example.
@@ -155,5 +155,5 @@ The content of the `links` property depends on the type of underlying datasets. 
 
 The `caption` appears at the bottom of the widget are usually omitted on Ocean Watch widgets.
 
-## Editing Widgets 
+# Editing Widgets 
 To edit an existing widget or its metadata, the Ocean Watch data team uses the [`advanced_chart_widget_edit` script](../../data-team-tools/advanced_widget_writer/advanced_chart_widget_edit.py) and the [`advanced_chart_widget_metadata_edit` script](../../data-team-tools/advanced_widget_writer/advanced_chart_widget_metadata_edit.py) respectively. 
