@@ -4,7 +4,7 @@ The content displayed at the front end of the Ocean Watch pages is controlled by
 ### Organization and Configuration
 
 #### Staging and Production
-The JSON file has two top level properties: `staging` and `production.` These control the versions of the page display in the `staging` and `production` environments respectively. The `staging` environment allows you to test and experiment with different resources and configuration options without displaying the page publicly. The `production` environment is the version of the page that is fully accessible publicly. 
+The JSON file has two top level properties: `staging` and `production.` These control the versions of the page display in the `staging` and `production` environments respectively. The `staging` environment allows you to test and experiment with different resources and configuration options without displaying the page publicly. Instead they will display only on the staging site (https://staging.resourcewatch.org/dashboards/ocean-watch). The `production` environment is the version of the page that is fully accessible publicly (https://resourcewatch.org/dashboards/ocean-watch). 
 
 Unless you are testing a new resource or configuration, the properties and values in these two sections should be exactly the same. 
 
