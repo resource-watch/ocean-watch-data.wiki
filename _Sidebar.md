@@ -1,5 +1,5 @@
 * [Ocean Watch Data](../wiki/Ocean-Watch-Data)
-* Key Concepts and Tools
+* Key Concepts
   * [Ocean Watch JSON](../wiki/Ocean-Watch-JSON)
   * [Geostore and Parameterized Queries](../wiki/Geostore-and-Parameterized-Queries)
 * Resources
