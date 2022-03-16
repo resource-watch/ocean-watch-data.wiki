@@ -23,23 +23,3 @@ The Ocean Watch Data Team can find a catalog of all datasets on Ocean Watch on S
 
 ### Generating a catalog of datasets on Ocean Watch 
 Run the [`get_datasets.py`](../../blob/main/datasets/get_datasets.py) script to generate a list of all the datasets that are currently used on Ocean Watch.
-
-## Uploading datasets for Ocean Watch
-For the data work flow to upload a __published__ Resource Watch dataset, refer to the [Resource Watch Data Workflow Manual](https://docs.google.com/document/d/1DiBLbbQ25L2lx7aopUWJp-6hSaA4aFaWi9yRch_9ub0/edit#). Published datasets must meet all of Resource Watch's data, content, and styling standards. The Resource Watch Data Team should provide any Ocean Watch Data Team members with extensive training. 
-
-It is important to note that __unpublished__ datasets do not need to meet all of Resource Watch's data, content, and styling standards. Read more about the exceptions below. Each section below corresponds to a step in the [Resource Watch Data Workflow Manual](https://docs.google.com/document/d/1DiBLbbQ25L2lx7aopUWJp-6hSaA4aFaWi9yRch_9ub0/edit#).
-
-### Document Data
-As stated above, key metadata information for unpublished datasets is documented in this repository, not on Resource Watch. This is due to the lack of an "explore" page for the dataset. To document a new dataset, create a new folder named `unique id_title` within the `datasets` folder. Copy the [`template`](../../datasets/template.md), change the name to `README.MD` and fill in the key information. This repository is configured to run scripts on a server. If a dataset needs to update on the server, include the same components inside the folder as those inside the Resource Watch [`near-real-time`](../../../nrt-scripts) dataset folders (see `resource-watch/nrt-scripts`). 
-
-### Prepare Data
-All data workflows should be well documented and reproducible to enable regular updates. Notebooks containing workflows and python scripts are stored in the the dataset folder and described in the folder's `README.md`.
-### Visualize Data	
-After the dataset has been connected to Resource Watch, the dataset will be visualized as a layer, a widget, or both. This depends on how the dataset fits into the Ocean Watch data narrative. If the dataset will be visualized in a map, create layers according to the [Resource Watch Data Workflow Manual](https://docs.google.com/document/d/1DiBLbbQ25L2lx7aopUWJp-6hSaA4aFaWi9yRch_9ub0/edit#). Since many of the unpublished datasets are tabular, they will not have layers. The visualizing step of the RW data workflow can be skipped.
-### Analyze Data
-If the dataset will be analyzed in a widget, follow the information in the [`widgets` folder](../../blob/main/widgets/)
-
-## Updating datasets
-Datasets on Ocean Watch should be evaluated at least twice a year to ensure the assets are kept up-to-date. Refer to the `Latest Check` and `Last Update` columns of the [RW Data Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1A3RbymgsB5bwljFsL20Brj-M29as0m2yPCAoAK25N6k/edit#gid=0). Evaluate all datasets with `Ocean Watch` in `Project` column. If you determine a dataset needs to be updated, refer to the `Update Strategy` to determine the type of workflow needed. Consult the [Update data](https://docs.google.com/document/d/1DiBLbbQ25L2lx7aopUWJp-6hSaA4aFaWi9yRch_9ub0/edit#bookmark=id.d2pmbpgadwqw) section of the RW Data Workflow Manual for detailed steps for published datasets. The `Github Link` column should direct you to the appropriate `README.md` with more details on the processing required to update the data.
-
-_note: many of the Ocean Watch datasets have not been updated since the launch of the site in November 2021. The first update will likely uncover bugs in workflows and scripts that were written an run on the author's local machine_
