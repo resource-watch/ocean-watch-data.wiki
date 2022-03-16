@@ -9,11 +9,10 @@
       * [Update a Dataset](../wiki/Update-a-Dataset)
     * [Widgets](../wiki/Widgets)
       * [View a Widget](../wiki/View-a-Widget)
-      * [Components of a Widget](../wiki/Components-of-a-Widget)
-      * Types of Widgets
+        * [Components of a Widget](../wiki/Components-of-a-Widget)
+      * [Create a Widget](../wiki/Create-a-Widget)
         * [Chart widgets](../wiki/Chart-Widgets)
         * [Map widgets](../wiki/Map-Widgets)
-      * [Create a Widget](../wiki/Create-a-Widget)
       * [Update a Widget](../wiki/Update-a-Widget)
     * [Indicators](../wiki/Indicators)
     * Mini-explore
