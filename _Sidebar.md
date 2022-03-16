@@ -12,7 +12,7 @@
       * [Components of a Widget](../wiki/Components-of-a-Widget)
       * Types of Widgets
         * [Chart widgets](../wiki/Chart-Widgets)
-        * [Map widgets](..wiki/Map-Widgets)
+        * [Map widgets](../wiki/Map-Widgets)
       * [Create a Widget](../wiki/Create-a-Widget)
       * [Update a Widget](../wiki/Update-a-Widget)
     * [Indicators](../wiki/Indicators)
