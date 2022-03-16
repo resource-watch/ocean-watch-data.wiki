@@ -6,9 +6,11 @@ A widget is a visual specification of how to style and render the data of a data
 
 ## Types of widgets
 There are three types of widgets on Ocean Watch
-1. Map widgets (standard)
-2. Chart widgets (standard)
-3. Indicator widgets (custom)
+1. [Map widgets](../wiki/Map-Widgets) (standard)
+2. [Chart widgets](../wiki/Chart-Widgets) (standard)
+3. [Indicator widgets'(../wiki/Indicators) (custom)
+
+[Indicators](../wiki/Indicators) are a custom feature on Ocean Watch and are very different from map and chart widgets. Therefore they are treated as their own resource in this wiki. 
 
 ## Catalog of widgets
 A [catalog of standard widgets](https://onewri.sharepoint.com/sites/WRI_ocean/Shared%20Documents/Ocean%20Watch/Development/Data/Widget%20Tracking%20Sheet.xlsx) (charts and maps) and a [catalog of indicators](https://onewri.sharepoint.com/sites/WRI_ocean/Shared%20Documents/Ocean%20Watch/Development/Data/Indicator%20Tracking%20Sheet.xlsx) can be found ins the Ocean Watch Data directory in SharePoint (see `Sustainable Ocean Initiative\Documents\Ocean Watch\Development\Data\`)
