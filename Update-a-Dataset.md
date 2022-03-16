@@ -4,7 +4,7 @@ Datasets on Ocean Watch should be evaluated at least twice a year to ensure the 
 ## Updating linked resources
 After updating a dataset you may need to update the layers of a [map widget](../wiki/Map-Widgets), or the queries in a [chart widget](../wiki/Chart-Widgets) or [indicators](../wiki/Indicators). Please see the wiki page for each resource for more information on how to update them.  
 
-## Update the Ocean Watch JSON
+## Updating the Ocean Watch JSON
 Finally, if updating a dataset involved creating any new resources (new datasets, layers, widgets), make sure these changes are [updated in the JSON](../wiki/Ocean-Watch-JSON).
 
 _note: many of the Ocean Watch datasets have not been updated since the launch of the site in November 2021. The first update will likely uncover bugs in workflows and scripts that were written an run on the author's local machine_
