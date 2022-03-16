@@ -8,7 +8,7 @@ A widget is a visual specification of how to style and render the data of a data
 There are three types of widgets on Ocean Watch
 1. [Map widgets](../wiki/Map-Widgets) (standard)
 2. [Chart widgets](../wiki/Chart-Widgets) (standard)
-3. [Indicator widgets'(../wiki/Indicators) (custom)
+3. [Indicator widgets](../wiki/Indicators) (custom)
 
 [Indicators](../wiki/Indicators) are a custom feature on Ocean Watch and are very different from map and chart widgets. Therefore they are treated as their own resource in this wiki. 
 
