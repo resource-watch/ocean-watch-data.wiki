@@ -4,7 +4,7 @@
 <img src="https://user-images.githubusercontent.com/48990320/157715146-68bab3de-77d5-4d51-a1a1-55c8d10f3578.png"  width="500">
 <img src="https://user-images.githubusercontent.com/48990320/157715070-6f285c66-c39a-4df1-ac3a-0f6bbd5338bc.png"  width="495">
 
-Widgets have 5 key attributes. These can be viewed from the API. <br>
+Widgets have 5 key attributes regardless of their type. These can be viewed from the API. <br>
 1. __Widget configuration__<br>
 The `widgetConfig` property of the `widget` `[attributes]` property corresponds to the widget configuration. The configuration controls the rendering of the widget. It is a JSON object and its organization is free form. For more information on how to create the `widgetConfig` for different widget types, navigate to their respective pages in the wiki using the sidebar.
 ```js
