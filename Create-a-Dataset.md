@@ -11,4 +11,4 @@ All data workflows should be well documented and reproducible to enable regular 
 ### Visualize Data	
 After the dataset has been connected to Resource Watch, the dataset will be visualized as a layer, a widget, or both. This depends on how the dataset fits into the Ocean Watch data narrative. If the dataset will be visualized in a map, create layers according to the [Resource Watch Data Workflow Manual](https://docs.google.com/document/d/1DiBLbbQ25L2lx7aopUWJp-6hSaA4aFaWi9yRch_9ub0/edit#). Since many of the unpublished datasets are tabular, they will not have layers. The visualizing step of the RW data workflow can be skipped.
 ### Analyze Data
-If the dataset will be analyzed in a widget, follow the information in the [`widgets` folder](../../blob/main/widgets/)
+If the dataset will be analyzed in a widget, follow the information in the [`widgets` wiki](../wiki/widgets)
