@@ -8,8 +8,9 @@ This wiki and the associated repository are reference materials for the Ocean Wa
 The wiki covers __all__ resources on Ocean Watch and can be used to answer the following questions
 1. What are the different types of resources on Ocean Watch?
 2. Where are the resources on Ocean Watch stored?
-3. How are resources on Ocean Watch created?
-4. How are resources on Ocean Watch maintained?
+3. How can you view resources on Ocean Watch?
+3. How can you create resources for Ocean Watch created?
+4. How can you update resources for Ocean Watch?
 
 ## The repository
 The [`ocean-watch-data` repository](../blob/master) contains code related documentation for dataset processing, analysis, and visualization of only those resources which __require data processing__ by the Ocean Watch Data Team: [`datasets`](../blob/master/datasets/), [`widgets`](../blob/master/widgets/), and [`indicators`](../blob/master/indicators/). 
