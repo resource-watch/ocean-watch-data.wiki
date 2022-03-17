@@ -15,4 +15,4 @@
       * [Map widgets](../wiki/Map-Widgets)
     * [Update a Widget](../wiki/Update-a-Widget)
   * [Indicators](../wiki/Indicators)
-  * Mini-explore
+  * [Mini-explore](../wiki/Mini-Explore)
