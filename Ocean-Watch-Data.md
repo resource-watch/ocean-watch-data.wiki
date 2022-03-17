@@ -1,5 +1,9 @@
-[Ocean Watch](https://oceanwatchdata.org) is a set of ocean data __resources__, curated using a custom [dashboard](https://resource-watch.github.io/doc-api/reference.html#dashboard) on [Resource Watch](https://resourcewatch.org). Ocean Watch will cover a variety of high-impact topics at the data-policy interface. Its is currently its initial phase as a minimum viable product. The 1st topic page is the "Land-sea interface" and we expect to develop and "Oceans and Climate" topic page soon.
+# What is Ocean Watch?
+[Ocean Watch](https://oceanwatchdata.org) is a set of ocean data __resources__, curated using a custom [dashboard](https://resource-watch.github.io/doc-api/reference.html#dashboard) on [Resource Watch](https://resourcewatch.org). 
 
+Ocean Watch is currently its initial phase. We are moving from a minimum viable product to a fully utilizable tool. Ocean Watch will cover a variety of high-impact topics at the data-policy interface. The 1st topic page developed was the "Land-sea interface." We expect to develop and "Oceans and Climate" topic page soon.
+
+# What can I use this wiki for?
 In this wiki __resources__ refer to all the elements hosted on Ocean Watch. These include `indicators`, chart and map `widgets`, `mini-explores`, and `text` as well as the `datasets` and `layers` that underlie these elements. 
 
 This wiki and the associated repository are reference materials for the Ocean Watch Data Team and interested Ocean Watch users.
