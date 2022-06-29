@@ -13,7 +13,7 @@ name = 'Contribution of blue food to protein supply in {{geostore_country_name}}
 After you run the script, it will return the id of the newly created widget.
 
 # Creating widget metadata on Resource Watch
-After you have created the widget, you can use the [`advanced_chart_widget_metadata_create` script](../../../data-team-tools/blob/master/advanced_widget_writer/advanced_chart_widget_metadata_create.py) to create metadata for the widget. Metadata fields inlcude `links` and a `caption`. 
+After you have created the widget, you can use the [`advanced_chart_widget_metadata_create` script](../../data-team-tools/blob/master/advanced_widget_writer/advanced_chart_widget_metadata_create.py) to create metadata for the widget. Metadata fields inlcude `links` and a `caption`. 
 
 The content of the `links` property depends on the type of underlying datasets. Always include a link to the source(s) website(s). Include a link to the Resource Watch explore page for any published datasets. Include a link to the dataset folder in Github is the dataset is unpublished. If the widget is a chart widget, include a link to the widget folder in Github. Use the below as an example.
 
